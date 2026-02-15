@@ -48,11 +48,7 @@ A few of the key tables/views used:
 ### **1. SQL Data Extraction**
 I wrote SQL queries to pull the right fields, clean the data, and create reusable views.
 
-Example views and scripts are included in the repo:
-
-```
-inventory_queries.sql
-```
+Example views and scripts are included in the repo.
 
 ### **2. Power BI Data Modeling**
 I built a star schema with:
@@ -61,11 +57,6 @@ I built a star schema with:
 - **2 fact tables**
 
 This made the DAX calculations cleaner and the visuals more accurate.
-
-```
-Datamodel1.png
-Datamodel2.png
-```
 
 ### **3. DAX + KPIs**
 Some of the KPIs I calculated:
