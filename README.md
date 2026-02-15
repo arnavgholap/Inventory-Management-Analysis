@@ -91,15 +91,6 @@ The report includes four pages:
 
 Each page is interactive, with navigation buttons, tooltips, and slicers.
 
-Screenshots:
-
-```
-InventoryPage.png
-ProductPage.png
-SalesPage.png
-InsightPage.png
-```
-
 ---
 
 ## 🔍 Key Insights
@@ -139,7 +130,7 @@ inventory-management-analysis/
 ├── SQL_view.png
 ├── SQL_PWBI.png
 ├── SQL_Tables.png
-└── Warehousepic.jpg                 # Cover image
+└── Warehousepic.jpg                 
 ```
 
 ---
